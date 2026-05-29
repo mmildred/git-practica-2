@@ -1,0 +1,6 @@
+@"
+Tareas pendientes:
+- Terminar práctica de Git
+- Estudiar ramas
+- Hacer pull request
+"@
